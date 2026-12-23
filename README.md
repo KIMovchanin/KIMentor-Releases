@@ -23,12 +23,15 @@
 - **Structured Markdown Lesson Cards** — renders sections into distinct cards (`Goal & 40-Min Lesson Plan`, `Connection to Prior Topics`, `Core Theory`, `Examples & Key Takeaways`, `Practice Tasks` with color-coded difficulty badges, and collapsible `Answers`).
 - **4 AI Providers (Bring Your Own Key)** — **OpenAI**, **Google Gemini**, **Anthropic Claude**, and **Mistral AI** with Android Keystore AES-256-GCM encrypted key storage, live model fetching, and reasoning-effort control.
 - **Bulk Topic Management** — duplicate, move, batch-edit, delete, or export multiple lessons to `.md` / `.zip`.
-- **Silent In-App Updates** — quietly checks this repository on startup when online and offers one-tap download & install when a new release is available.
+- **Silent Update Checks** — quietly checks this repository on startup when online and opens the official GitHub APK download link in your browser (without requesting the intrusive `REQUEST_INSTALL_PACKAGES` permission).
 
 ### Installation (Android 8.0+)
 1. Download `KIMentor-v*.apk` from [**Releases**](https://github.com/KIMovchanin/KIMentor-Releases/releases/latest).
 2. Open the APK on your device and allow installing from unknown sources if prompted.
 3. Future releases install **seamlessly over the existing app** keeping all local data intact (signed with the same permanent release key).
+
+> [!TIP]
+> **Google Play Protect notice:** Starting with `v1.0.2`, KIMentor removed the `REQUEST_INSTALL_PACKAGES` permission and only requests `INTERNET` and `ACCESS_NETWORK_STATE`. Because direct GitHub APK releases are signed with an independent developer key (not yet distributed through Google Play or RuStore), Play Protect may still display *"Play Protect hasn't seen an app from this developer before"* on first install. If you downloaded the APK from this official repository, tap **More details -> Install anyway**.
 
 ---
 
@@ -51,9 +54,12 @@
 - **Структурированные конспекты в Markdown** — автоматическая разбивка по карточкам-блокам (`Цель и план на 40 мин`, `Связь с прошлыми темами`, `Теория`, `Примеры`, `Практические задания` с цветными бейджами сложности: *2 простых, 1 среднее, 1 сложное*, и сворачиваемый блок `Ответы`).
 - **4 ИИ-сервиса на выбор (свой API-ключ)** — **OpenAI**, **Google Gemini**, **Anthropic Claude**, **Mistral AI** с зашифрованным хранением ключей (**Android Keystore AES-256-GCM**), подгрузкой списка моделей и выбором степени размышления.
 - **Массовые операции над темами** — дублирование, перенос, пакетная правка, удаление и экспорт в `.md` / `.zip`.
-- **Тихие автообновления** — при запуске с интернетом приложение проверяет новые релизы в этом репозитории и предлагает обновиться прямо внутри приложения.
+- **Тихая проверка обновлений** — при запуске с интернетом приложение проверяет новые релизы в этом репозитории и открывает официальную ссылку на скачивание APK в браузере (без разрешения `REQUEST_INSTALL_PACKAGES`).
 
 ### Установка на Android (8.0+)
 1. Скачайте файл `KIMentor-v*.apk` со страницы [**Releases**](https://github.com/KIMovchanin/KIMentor-Releases/releases/latest).
 2. Откройте файл на телефоне и при необходимости разрешите установку из неизвестных источников.
 3. Обновления устанавливаются **поверх текущей версии без потери данных** (все релизы подписаны единым постоянным ключом).
+
+> [!TIP]
+> **Примечание о Google Play Protect:** начиная с `v1.0.2`, из приложения полностью удалено разрешение `REQUEST_INSTALL_PACKAGES` — остались только `INTERNET` и `ACCESS_NETWORK_STATE`. Однако поскольку APK распространяется напрямую через GitHub и подписан личным ключом разработчика (пока без публикации в Google Play или RuStore), Play Protect при первой установке всё ещё может показывать предупреждение о незнакомом разработчике. Если файл скачан из этого официального репозитория, нажмите **Подробнее -> Всё равно установить**.
