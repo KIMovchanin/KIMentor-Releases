@@ -24,6 +24,7 @@
 - **4 AI Providers (Bring Your Own Key)** — **OpenAI**, **Google Gemini**, **Anthropic Claude**, and **Mistral AI** with Android Keystore AES-256-GCM encrypted key storage, live model fetching, and reasoning-effort control.
 - **Bulk Topic Management** — duplicate, move, batch-edit, delete, or export multiple lessons to `.md` / `.zip`.
 - **Silent Update Checks** — quietly checks this repository on startup when online and opens the official GitHub APK download link in your browser (without requesting the intrusive `REQUEST_INSTALL_PACKAGES` permission).
+- **Full Data Backup & Restore** — export all schools, groups, students, lesson notes, prompts, and model settings to a single `.json` file from Settings and restore anytime (`Replace all` or `Merge`). API keys stay strictly local and are excluded from backups; Android **Clear Data** wipes all local app data completely.
 
 ### Installation (Android 8.0+)
 1. Download `KIMentor-v*.apk` from [**Releases**](https://github.com/KIMovchanin/KIMentor-Releases/releases/latest).
@@ -55,6 +56,7 @@
 - **4 ИИ-сервиса на выбор (свой API-ключ)** — **OpenAI**, **Google Gemini**, **Anthropic Claude**, **Mistral AI** с зашифрованным хранением ключей (**Android Keystore AES-256-GCM**), подгрузкой списка моделей и выбором степени размышления.
 - **Массовые операции над темами** — дублирование, перенос, пакетная правка, удаление и экспорт в `.md` / `.zip`.
 - **Тихая проверка обновлений** — при запуске с интернетом приложение проверяет новые релизы в этом репозитории и открывает официальную ссылку на скачивание APK в браузере (без разрешения `REQUEST_INSTALL_PACKAGES`).
+- **Полное резервное копирование** — выгрузка и загрузка всех школ, классов, учеников, конспектов, промптов и настроек моделей одним `.json`-файлом прямо в Настройках (`Заменить всё` или `Объединить`). API-ключи не выгружаются ради безопасности; системная кнопка Android **Очистить данные (Clear Data)** полностью стирает всю локальную базу.
 
 ### Установка на Android (8.0+)
 1. Скачайте файл `KIMentor-v*.apk` со страницы [**Releases**](https://github.com/KIMovchanin/KIMentor-Releases/releases/latest).
